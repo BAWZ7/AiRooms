@@ -1,0 +1,75 @@
+name: supabase_chat_app
+description: "تطبيق دردشة جماعية مبني على Supabase مع تكامل الذكاء الاصطناعي."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Supabase للتكامل مع قاعدة البيانات والمصادقة
+  supabase_flutter: ^2.5.0
+
+  # Riverpod لإدارة الحالة
+  flutter_riverpod: ^2.5.1
+
+  # GoRouter للتنقل بين الشاشات
+  go_router: ^13.2.4
+
+  # Google Fonts للخطوط الجذابة
+  google_fonts: ^6.2.1
+
+  # لإجراء طلبات HTTP إلى Gemini API
+  http: ^1.2.1
+
+  # لتنسيق الوقت والتاريخ
+  intl: ^0.19.0
+
+  # للتعامل مع متغيرات البيئة (API Keys)
+  flutter_dotenv: ^5.1.0
+
+  # لإنشاء معرفات فريدة
+  uuid: ^4.4.0
+  
+  cupertino_icons: ^1.0.6
+
+  flutter_localization:
+  google_generative_ai: ^0.4.0 # For Gemini AI
+
+  timeago: ^3.6.1             # To display time nicely (e.g., "5 minutes ago")
+
+  
+
+  # ... other dependencies
+  flutter_markdown: ^0.7.1 # <--- أضف هذا السطر
+
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+flutter_icons:
+  android: true
+  image_path: "icon.png"
+
+  
+  # لإضافة الخطوط المخصصة
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: assets/fonts/Cairo-Regular.ttf
+  #       - asset: assets/fonts/Cairo-Bold.ttf
+  #         weight: 700
+
+  # لإضافة ملف .env الذي سيحتوي على مفاتيح API
+  
